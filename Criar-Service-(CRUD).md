@@ -18,13 +18,15 @@ class YourService extends CRUDService
 }
 ```
 
-### Por que estender `CRUDService`
+### Herança `CRUDService`
+O `CRUDService` encapsula todas as operações com o modelo RotyPHP:
 
-Ao estender `CRUDService`, sua entidade herda todas as operações básicas de banco de dados:
-- criação
-- leitura
-- atualização
-- exclusão
+- `getAll()` — consulta todos os registros
+- `getData($uniqueId)` — consulta por `uniqueid`
+- `getUniqueData()` — consulta o primeiro registro
+- `create($data)` — cria novo registro
+- `update($data, $uniqueId)` — atualiza registro existente
+- `delete($uniqueId)` — deleta registro
 
 ### Como usar
 `(new YourService())->select()->first()`
