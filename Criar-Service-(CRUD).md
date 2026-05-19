@@ -1,4 +1,4 @@
-# Criar um Service CRUD
+# Criação
 
 O service é a camada que conecta o controller ao modelo.
 
@@ -18,7 +18,7 @@ class YourService extends CRUDService
 }
 ```
 
-### Herança `CRUDService`
+# Herança `CRUDService`
 O `CRUDService` encapsula todas as operações com o modelo RotyPHP:
 
 - `getAll()` — consulta todos os registros
@@ -28,7 +28,7 @@ O `CRUDService` encapsula todas as operações com o modelo RotyPHP:
 - `update($data, $uniqueId)` — atualiza registro existente
 - `delete($uniqueId)` — deleta registro
 
-### Como usar
+# Como usar
 `(new YourService())->select()->first()`
 
 Veja mais no RotyPHP.
