@@ -5,6 +5,6 @@ O `school-api` é uma API REST em PHP projetada para ser simples, modular e exte
 
 ## Páginas
 Use os arquivos abaixo para navegar pelos temas principais:
-- [Criar um Controller CRUD](create-controller.md)
-- [Criar um Service CRUD](create-service.md)
-- [Criar uma Migration](create-migration.md)
+- [Criar um Controller CRUD](https://github.com/silvaleal/school-api/wiki/Create-Controller-(CRUD))
+- [Criar um Service CRUD](https://github.com/silvaleal/school-api/wiki/Criar-Service-(CRUD))
+- [Criar uma Migration](https://github.com/silvaleal/school-api/wiki/Criar-Migration)
