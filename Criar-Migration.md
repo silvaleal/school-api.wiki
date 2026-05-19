@@ -1,4 +1,4 @@
-# Criar uma Migration
+# Criação
 
 O projeto usa migrations em `app/Migrations/` para definir as tabelas do SQLite.
 
