@@ -16,8 +16,5 @@ class YourController extends CRUDController
 }
 ```
 
-### O que isso faz
-
-- Recebe a dependência `CRUDService`
-- Herdar todos os métodos CRUD de `CRUDController`
-- Permite adicionar lógica específica somente se necessário
+## Nota
+Herdamos os métodos do `CRUDController` para não precisar recriar tudo do zero.
